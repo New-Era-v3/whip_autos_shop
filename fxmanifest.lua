@@ -20,8 +20,8 @@ files {
     'data/whiplash_shop_timecycle.xml',
 }
 
-data_file 'DLC_ITYP_REQUEST' 'stream/whiplash_shop.ytyp'
-data_file 'DLC_ITYP_REQUEST' 'stream/whiplash_shop_ext.ytyp'   -- the roller door
+data_file 'DLC_ITYP_REQUEST' 'stream_enhanced/whiplash_shop.ytyp'
+data_file 'DLC_ITYP_REQUEST' 'stream_enhanced/whiplash_shop_ext.ytyp'   -- the roller door
 data_file 'INTERIOR_PROXY_ORDER_FILE' 'whiplash_shop_interiorproxies.meta'   -- interior slot 5300
 -- the shop's own lighting (timecycle)
 data_file 'TIMECYCLEMOD_FILE' 'data/whiplash_shop_timecycle.xml'
